@@ -1,0 +1,4 @@
+Copy these files from your old HTML project into this public folder:
+  - 2x2.jpg
+  - project1.png
+  - project2.png
